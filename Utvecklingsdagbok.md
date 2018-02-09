@@ -3,7 +3,7 @@
 Jag har anpassat sidorna för respektive land för stående och liggande mobil samt laddad ner ett par bilder.
 
 ## Vad har jag lärt mig/vad var svårt?
-Jag har lärt mig hur praktiskt det är med vw och wh istället för att använda px samt hur man länkar in bilder i html och css, jag har också lärt mig hur man gör så att bilderna alltid passar oavsett storlek på sidan.
+Jag har lärt mig hur praktiskt det är med vw och vh istället för att använda px samt hur man länkar in bilder i html och css, jag har också lärt mig hur man gör så att bilderna alltid passar oavsett storlek på sidan.
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag göra färdigt alla under-sidor (vilket lär gå ganska snabbt), fixa bilderna i photoshop, börja på meddelande-sidan och möjligtvis göra meny-fliken.
