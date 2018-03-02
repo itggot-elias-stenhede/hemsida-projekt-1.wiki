@@ -1,3 +1,14 @@
+# 2018-03-02
+## Vad har jag gjort idag?
+Jag har fixat meddelande-sidan och gjort så att man får respons efter att man har skickat ett meddelande
+
+## Vad har jag lärt mig/vad var svårt?
+Texten låg ett tag över en av mina knappar, jag löste detta genom att byta ordning på dem i html-dokumentet.
+
+## Vad ska jag göra nästa gång?
+Detta var sista gången men hemma ska jag fixa meny-sidan och fixa till allt som ser konstigt ut. Jag ska även fixa meddelande-sidan och göra så att man kommer till startsidan då man klickar på loggan från huvudsidan.
+
+
 # 2018-02-09
 ## Vad har jag gjort idag?
 Jag har anpassat sidorna för respektive land för stående och liggande mobil samt laddad ner ett par bilder.
